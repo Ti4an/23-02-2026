@@ -1,0 +1,14 @@
+Tiempo por VALOR (Copias): 0.000005 segundos Tiempo por 
+PUNTERO (Ref): 0.000004 segundos
+
+CONCLUSIÓN: Usar punteros fue 1.25x veces más rápido.
+
+
+El uso de punteros resulta considerablemente mas eficiente, ya 
+que evita la duplicacion completa de la estructura en cada 
+llamado a la funcion. En lugar de copiar todos los datos, 
+unicamente transmite la direccion de memoria donde estos se 
+encuentran almacenados, esto reduce significativamente el 
+trafico de memoria y elimina la necesidad de reservar espacio 
+adicional en el stack para una copia completa de la estructura 
+original

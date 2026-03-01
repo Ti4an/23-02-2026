@@ -1,0 +1,10 @@
+--- INICIO DEL EXPERIMENTO DE CAPACIDAD ---
+Tamaño a reservar: 15 MB
+
+[HEAP] Intentando reservar arreglo en Heap (Punteros)...
+[HEAP] Éxito. Dirección de memoria base: 0x7f9c6d70b010
+[HEAP] Memoria liberada.
+
+[STACK] Intentando reservar arreglo en Stack...
+[STACK] Éxito. Primer elemento: 1.000000
+--- FIN DEL PROGRAMA (Si lees esto, el Stack aguantó) ---
